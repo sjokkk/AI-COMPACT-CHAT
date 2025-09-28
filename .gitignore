@@ -1,0 +1,9 @@
+dist/
+.DS_Store
+out/
+*.log
+node_modules/
+.vscode/
+*.zip
+*.map
+release/
